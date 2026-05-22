@@ -52,3 +52,11 @@ Ela utiliza redes e protocolos de comunicação para transmitir os dados coletad
 *Digital Twin*
 o Digital Twin é uma representação virtual de um objeto,processo ou sistema físico.
 Ele recebe dados em tempo real de sensores ioT para simula o comportamento do objeto real
+
+
+<img width="252" height="571" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/46de6f53-3822-4415-bb4f-c98c45a77ef5" />
+
+
+
+
+                    
